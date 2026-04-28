@@ -1,0 +1,23 @@
+# Banco de dados do Qdrant (gerado automaticamente ao rodar)
+qdrant_storage/
+
+# Ambiente virtual Python
+venv/
+.venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Cache do DeepFace (pesos dos modelos baixados automaticamente)
+.deepface/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Variáveis de ambiente
+.env
